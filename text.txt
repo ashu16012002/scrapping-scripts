@@ -1,0 +1,6 @@
+We have many abstracts (rows) on the page.
+Each abstract belongs to a date.
+Matches authors with their corresponding affiliations
+I understand that you want to propagate the session_number and program_type to all subsequent entries until new values are found. 
+<sup> elements are usually used for affiliation numbers, references, or footnotes in research papers.
+while keeping everything else unchanged.
